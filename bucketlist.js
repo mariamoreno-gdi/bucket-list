@@ -69,6 +69,33 @@ const SEASONS = {
     "Escribe una carta a tu yo de 80 años",
   ],
 
+  winter: [
+    "Ver \"Tienes un email\"",
+    "Ver \"Solo en casa\"",
+    "Ver \"The Holiday\"",
+    "Ver \"Pesadilla antes de Navidad\"",
+    "Ver \"Dash y Lily\"",
+    "Beber una taza de chocolate caliente",
+    "Hacer galletas",
+    "Poner música navideña (no tienen por qué ser villancicos)",
+    "Apagar el móvil y leer bajo una manta",
+    "Escribir una carta a tu yo de principios de año",
+    "Escribir una carta a tu yo del diciembre que viene",
+    "Hacer castañas",
+    "Crear un visionboard del año que viene",
+    "Apagar todas las luces menos las del árbol",
+    "Aprender a envolver regalos bien",
+    "Hacer guirnaldas de papel",
+    "Cenar a la luz de las velas",
+    "Hacerte un regalo y ponerlo bajo el árbol",
+    "Aprender a tejer una bufanda",
+    "Escribir una felicitación navideña a mano",
+    "Escribir tu bingo para el año que viene",
+    "Ver \"Jungla de cristal\"",
+    "Hazte una foto con el jersey más feo que tengas",
+    "Maratón de \"Harry Potter\" (en DVD)",
+  ],
+
 };
 
 // No toques esta línea
